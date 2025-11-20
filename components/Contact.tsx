@@ -37,15 +37,15 @@ const Contact: React.FC = () => {
                         </div>
                         <div className="flex items-center space-x-4">
                             <PhoneIcon className="h-6 w-6 text-primary"/>
-                            <span className="text-secondary">+92 300 1234567</span>
+                            <span className="text-secondary">0336- 8095041</span>
                         </div>
                         <div className="flex items-center space-x-4">
                             <EnvelopeIcon className="h-6 w-6 text-primary"/>
-                            <span className="text-secondary">help@unicommerce.pk</span>
+                            <span className="text-secondary">sindh.university@gmail.com</span>
                         </div>
                          <div>
                             <h3 className="text-xl font-bold text-dark">Visit Us</h3>
-                            <p className="mt-2 text-secondary">123 University Road, Karachi, Pakistan</p>
+                            <p className="mt-2 text-secondary">jamshoro Hyd, Sindh</p>
                         </div>
                     </div>
                     
