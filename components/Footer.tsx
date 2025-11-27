@@ -72,7 +72,7 @@ const Footer: React.FC = () => {
         </div>
         <div className="mt-12 border-t border-gray-700 pt-8 text-center space-y-2">
           <p className="text-base text-gray-400">&copy; {new Date().getFullYear()} UniCommerce. All rights reserved.</p>
-          <p className="text-sm text-gray-500">project created by khayam ul mulik 2k22/CSE/53</p>
+          <p className="text-sm text-gray-500">project created by khayam ul mulik 2k22/CSE/53 & Ibadullah khan 2K22/CSE/46</p>
         </div>
       </div>
     </footer>
